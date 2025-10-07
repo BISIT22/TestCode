@@ -1,0 +1,45 @@
+/* Основной фон и шрифты */
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+}
+
+/* Контейнеры */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Кнопки */
+.button {
+  background-color: #4a8fe7;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background-color: #3a7bc8;
+}
+
+.button:active {
+  background-color: #2f6cb2;
+}
+
+/* Ссылки */
+.link {
+  color: #4a8fe7;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
